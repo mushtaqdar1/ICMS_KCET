@@ -1,0 +1,60 @@
+# ==================== OS ====================
+.DS_Store
+Thumbs.db
+
+# ==================== IDE ====================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==================== .NET ====================
+bin/
+obj/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.log
+.vs/
+*.nupkg
+project.lock.json
+*.csproj.user
+
+# ==================== Node.js ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ==================== Build Output ====================
+dist/
+build/
+out/
+*.js.map
+
+# ==================== Environment ====================
+.env
+.env.local
+.env.*.local
+!.env.example
+appsettings.Development.json
+appsettings.Production.json
+
+# ==================== Logs ====================
+logs/
+*.log
+
+# ==================== Docker ====================
+.docker/
+
+# ==================== Coverage ====================
+coverage/
+*.lcov
+
+# ==================== Temporary ====================
+tmp/
+temp/
+*.tmp
